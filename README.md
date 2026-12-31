@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Mir - full-stack engineer building reliable, AI-first products for the web" width="100%">
+  <img src="https://github.com/user-attachments/assets/8694ed9b-c6f0-4aa8-af96-9d6ae4acdc93" alt="Mir - full-stack engineer building reliable, AI-first products for the web" width="100%">
   <sub>Exploring agentic workflows, resilient systems, and expressive tools.
   </sub>
 </p>
